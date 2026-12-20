@@ -2,7 +2,7 @@
 
 [**English**](./README.md) | [简体中文](./README.zh-CN.md)
 
-Open-source AI agent skills created by Bluue.
+AI agent skills by Bluue, available under [MITNC-1.0](./LICENSE).
 
 ## Skills
 
@@ -198,4 +198,6 @@ cp -R ./bluue-ai-skills/blue-software-engineering-gpt ~/.codex/skills/
 
 ## License
 
-MIT
+Bluue’s original work is licensed under [MIT + NO CLAUDE (MITNC-1.0)](./LICENSE). Third-party material retains its original terms. See the [Elaya license](bluue-ui-design/references/LICENSE.elaya.txt) and [Impeccable notices](bluue-ui-design/references/NOTICE.impeccable.md).
+
+Previously distributed MIT copies retain their original terms.

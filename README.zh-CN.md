@@ -2,7 +2,7 @@
 
 [English](./README.md) | [**简体中文**](./README.zh-CN.md)
 
-Bluue 创建的开源 AI Agent Skills。
+Bluue 创建的 AI Agent Skills，采用 [MITNC-1.0](./LICENSE) 许可。
 
 ## Skills
 
@@ -198,4 +198,6 @@ cp -R ./bluue-ai-skills/blue-software-engineering-gpt ~/.codex/skills/
 
 ## 许可证
 
-MIT
+Bluue 的原创内容采用 [MIT + NO CLAUDE（MITNC-1.0）](./LICENSE) 许可。第三方内容沿用各自的许可证，详见 [Elaya 许可](bluue-ui-design/references/LICENSE.elaya.txt) 和 [Impeccable 声明](bluue-ui-design/references/NOTICE.impeccable.md)。
+
+此前按 MIT 许可分发的副本仍适用原条款。
