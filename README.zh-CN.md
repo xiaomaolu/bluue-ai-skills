@@ -91,6 +91,12 @@ Bluue 创建的 AI Agent Skills，采用 [MITNC-1.0](./LICENSE) 许可。
 使用 $bluue-infographic-series 把这篇研究报告整理成 5 张 9:16 系列信息图。保留原文语言，使用统一的杂志编辑风格，每张只讲一个重点。
 ```
 
+### bluue-concept-exploration
+
+为品牌、Logo、海报、网站、插画和视频探索视觉隐喻，比较不同方向，或把已有创意深化成具体画面。可独立使用，也可供五个设计类技能按需调用。
+
+试试 [`$bluue-concept-exploration`](./bluue-concept-exploration/SKILL.md)，让「KT！！！」的三个感叹号表现一声喊叫的回声。
+
 ### bluue-ui-design
 
 一个基于 Bluue 克制型界面偏好的产品 UI 设计、实现、修改与审查 Skill。
@@ -176,6 +182,7 @@ git clone https://github.com/xiaomaolu/bluue-ai-skills.git
 Copy-Item -Recurse -LiteralPath ".\bluue-ai-skills\social-content-engine" -Destination "$env:USERPROFILE\.codex\skills\"
 Copy-Item -Recurse -LiteralPath ".\bluue-ai-skills\bluue-minimal-doodle" -Destination "$env:USERPROFILE\.codex\skills\"
 Copy-Item -Recurse -LiteralPath ".\bluue-ai-skills\bluue-infographic-series" -Destination "$env:USERPROFILE\.codex\skills\"
+Copy-Item -Recurse -LiteralPath ".\bluue-ai-skills\bluue-concept-exploration" -Destination "$env:USERPROFILE\.codex\skills\"
 Copy-Item -Recurse -LiteralPath ".\bluue-ai-skills\bluue-ui-design" -Destination "$env:USERPROFILE\.codex\skills\"
 Copy-Item -Recurse -LiteralPath ".\bluue-ai-skills\blyue-web-design" -Destination "$env:USERPROFILE\.codex\skills\"
 Copy-Item -Recurse -LiteralPath ".\bluue-ai-skills\chart-selection" -Destination "$env:USERPROFILE\.codex\skills\"
@@ -189,6 +196,7 @@ Copy-Item -Recurse -LiteralPath ".\bluue-ai-skills\blue-software-engineering-gpt
 cp -R ./bluue-ai-skills/social-content-engine ~/.codex/skills/
 cp -R ./bluue-ai-skills/bluue-minimal-doodle ~/.codex/skills/
 cp -R ./bluue-ai-skills/bluue-infographic-series ~/.codex/skills/
+cp -R ./bluue-ai-skills/bluue-concept-exploration ~/.codex/skills/
 cp -R ./bluue-ai-skills/bluue-ui-design ~/.codex/skills/
 cp -R ./bluue-ai-skills/blyue-web-design ~/.codex/skills/
 cp -R ./bluue-ai-skills/chart-selection ~/.codex/skills/

@@ -45,6 +45,8 @@ Accept natural-language requests. Do not require the user to provide a parameter
 
 ## Workflow
 
+When a series needs an original visual metaphor, optionally use $bluue-concept-exploration. Preserve the source facts, scales and comparisons.
+
 ### 1. Resolve the request
 
 Determine:

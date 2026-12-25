@@ -28,6 +28,8 @@ Accept natural-language requests. Do not require the user to provide a parameter
 
 ## Workflow
 
+When the subject needs a fresh visual metaphor, optionally use $bluue-concept-exploration to find one telling action before choosing symbols.
+
 ### 1. Determine the requested output
 
 - Generate an image by default.

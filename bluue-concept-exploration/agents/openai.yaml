@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blue 创意概念探索"
+  short_description: "探索原创视觉隐喻，深化已有想法，选出适合品牌和媒介的创意方向"
+  default_prompt: "用 $bluue-concept-exploration 为我的项目探索视觉概念，说明关键画面并推荐一个方向。"

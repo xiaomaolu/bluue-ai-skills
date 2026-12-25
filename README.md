@@ -91,6 +91,12 @@ Example:
 Use $bluue-infographic-series to turn this research report into a 5-frame 9:16 visual series. Keep the source language, use one consistent editorial style, and make each frame focus on one takeaway.
 ```
 
+### bluue-concept-exploration
+
+Explore visual ideas for brands, logos, posters, websites, illustrations and videos. Compare distinct concepts or develop a chosen idea into a concrete scene. The five design skills can use it when installed alongside them.
+
+Try [`$bluue-concept-exploration`](./bluue-concept-exploration/SKILL.md) with “How could the three exclamation marks in KT!!! convey an echo?”
+
 ### bluue-ui-design
 
 A product UI design, implementation, revision, and audit skill built around Bluue's restrained interface preferences.
@@ -176,6 +182,7 @@ Copy the skill you want into your Codex skills directory.
 Copy-Item -Recurse -LiteralPath ".\bluue-ai-skills\social-content-engine" -Destination "$env:USERPROFILE\.codex\skills\"
 Copy-Item -Recurse -LiteralPath ".\bluue-ai-skills\bluue-minimal-doodle" -Destination "$env:USERPROFILE\.codex\skills\"
 Copy-Item -Recurse -LiteralPath ".\bluue-ai-skills\bluue-infographic-series" -Destination "$env:USERPROFILE\.codex\skills\"
+Copy-Item -Recurse -LiteralPath ".\bluue-ai-skills\bluue-concept-exploration" -Destination "$env:USERPROFILE\.codex\skills\"
 Copy-Item -Recurse -LiteralPath ".\bluue-ai-skills\bluue-ui-design" -Destination "$env:USERPROFILE\.codex\skills\"
 Copy-Item -Recurse -LiteralPath ".\bluue-ai-skills\blyue-web-design" -Destination "$env:USERPROFILE\.codex\skills\"
 Copy-Item -Recurse -LiteralPath ".\bluue-ai-skills\chart-selection" -Destination "$env:USERPROFILE\.codex\skills\"
@@ -189,6 +196,7 @@ Copy-Item -Recurse -LiteralPath ".\bluue-ai-skills\blue-software-engineering-gpt
 cp -R ./bluue-ai-skills/social-content-engine ~/.codex/skills/
 cp -R ./bluue-ai-skills/bluue-minimal-doodle ~/.codex/skills/
 cp -R ./bluue-ai-skills/bluue-infographic-series ~/.codex/skills/
+cp -R ./bluue-ai-skills/bluue-concept-exploration ~/.codex/skills/
 cp -R ./bluue-ai-skills/bluue-ui-design ~/.codex/skills/
 cp -R ./bluue-ai-skills/blyue-web-design ~/.codex/skills/
 cp -R ./bluue-ai-skills/chart-selection ~/.codex/skills/
